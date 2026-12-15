@@ -86,6 +86,17 @@ The project includes the following visualizations:
 2. Rating Distribution
 3. Top 10 Book Categories
 4. Price vs Rating
+### Book Price Distribution
+![Price Distribution](charts/price_distribution.png)
+
+### Rating Distribution
+![Rating Distribution](charts/rating_distribution.png)
+
+### Category Distribution
+![Category Distribution](charts/category_distribution.png)
+
+### Price vs Rating
+![Price vs Rating](charts/price_vs_rating.png)
 
 ## Key Business Insights
 
